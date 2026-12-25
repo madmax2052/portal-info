@@ -1,4 +1,4 @@
-const CACHE_NAME = 'interia-portal-v7';
+const CACHE_NAME = 'interia-portal-v8';
 const PRECACHE_URLS = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', (event) => {
