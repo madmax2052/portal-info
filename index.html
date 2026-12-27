@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Interia</title>
-  <meta name="theme-color" content="#162a68" />
+  <title>Raciborski Express</title>
+  <meta name="theme-color" content="#c80208" />
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-  <meta name="apple-mobile-web-app-title" content="Interia" />
+  <meta name="apple-mobile-web-app-title" content="Raciborski Express" />
   <link rel="manifest" href="manifest.json" />
   <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
@@ -18,20 +18,20 @@
     .no-scrollbar::-webkit-scrollbar { display: none; }
     .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
 
-    /* Portal-specific styling matching the mobile news portal aesthetic */
+    /* Portal-specific styling matching the Raciborski Express mobile news portal aesthetic */
     .portal-surface {
       background: #ffffff;
-      color: #182230;
+      color: #18181b;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
     }
     .portal-logo-main {
-      color: #162a68;
+      color: #111111;
       font-weight: 800;
       letter-spacing: -0.045em;
       line-height: 0.9;
     }
     .portal-logo-sub {
-      color: #162a68;
+      color: #c80208;
       font-weight: 700;
       letter-spacing: -0.02em;
       line-height: 1;
@@ -39,26 +39,26 @@
     .portal-hero-gradient {
       background: linear-gradient(
         to top,
-        rgba(8, 12, 22, 0.90) 0%,
-        rgba(8, 12, 22, 0.52) 45%,
-        rgba(8, 12, 22, 0.08) 78%,
-        rgba(8, 12, 22, 0) 100%
+        rgba(12, 8, 10, 0.92) 0%,
+        rgba(12, 8, 10, 0.54) 45%,
+        rgba(12, 8, 10, 0.08) 78%,
+        rgba(12, 8, 10, 0) 100%
       );
     }
     .portal-nav-shadow {
-      box-shadow: 0 -2px 12px rgba(15, 23, 42, 0.08);
+      box-shadow: 0 -2px 12px rgba(24, 24, 27, 0.08);
     }
     .portal-home-btn {
-      background: #142a66;
-      box-shadow: 0 4px 12px rgba(20, 42, 102, 0.35);
+      background: #c80208;
+      box-shadow: 0 4px 12px rgba(200, 2, 8, 0.36);
     }
     .portal-ad-bar {
       background: #ffe100;
       color: #111827;
     }
     .portal-ticker-bar {
-      background: #f3f8fd;
-      border-bottom: 1px solid #e2ecf6;
+      background: #fef5f5;
+      border-bottom: 1px solid #f5d5d6;
     }
     .portal-phone-frame {
       width: 100%;
@@ -164,11 +164,11 @@
     <header id="studio-toolbar" class="sticky top-0 z-30 border-b border-[var(--border)] bg-[var(--card)] px-4 py-2.5">
       <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-2">
         <div class="flex items-center gap-2.5 min-w-0">
-          <div class="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)] font-bold text-sm">
-            P
+          <div class="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-[#c80208] text-white font-black text-sm">
+            R
           </div>
           <div class="min-w-0">
-            <h1 class="text-sm font-semibold truncate text-[var(--foreground)]">Kreator Portalu Mobilnego</h1>
+            <h1 class="text-sm font-semibold truncate text-[var(--foreground)]">Raciborski Express — Kreator Portalu</h1>
             <p class="text-xs text-[var(--muted-foreground)] truncate">Edytuj artykuły, pasek „NOWE”, zdjęcia i układ na żywo</p>
           </div>
         </div>
@@ -203,18 +203,18 @@
           <div id="portal-ad-container" class="portal-ad-bar shrink-0"></div>
 
           <!-- Portal Header -->
-          <div class="shrink-0 bg-white px-4 py-2 flex items-center justify-between border-b border-slate-100 select-none">
+          <div class="shrink-0 bg-white px-4 py-2 flex items-center justify-between border-b border-red-100/80 select-none">
             <button id="portal-logo-btn" type="button" class="flex items-center cursor-pointer bg-transparent border-0 p-0 text-left focus:outline-none" title="Kliknij 4x aby otworzyć edytor w trybie pełnoekranowym">
-              <img id="portal-logo-img" src="data:image/png;base64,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" alt="Interia Teraz" class="h-[42px] w-auto object-contain block" />
+              <img id="portal-logo-img" src="logo.png" alt="Raciborski Express" class="h-[38px] w-auto object-contain block" />
             </button>
-            <div class="flex items-center gap-4 text-[#162a68]">
-              <button id="portal-mail-btn" type="button" class="p-1 hover:opacity-70 transition" aria-label="Poczta" title="Poczta">
+            <div class="flex items-center gap-4 text-[#18181b]">
+              <button id="portal-mail-btn" type="button" class="p-1 hover:text-[#c80208] transition" aria-label="Poczta" title="Poczta">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                   <rect x="2" y="4" width="20" height="16" rx="2"></rect>
                   <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
                 </svg>
               </button>
-              <button id="portal-menu-btn" type="button" class="p-1 hover:opacity-70 transition" aria-label="Menu" title="Menu">
+              <button id="portal-menu-btn" type="button" class="p-1 hover:text-[#c80208] transition" aria-label="Menu" title="Menu">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
                   <line x1="3" y1="6" x2="21" y2="6"></line>
                   <line x1="3" y1="12" x2="21" y2="12"></line>
@@ -232,8 +232,8 @@
           <!-- Drawer Overlay for Hamburger Menu inside phone -->
           <div id="portal-menu-drawer" class="hidden absolute inset-0 z-30 bg-slate-900/40 backdrop-blur-[1px] flex justify-end">
             <div class="w-64 max-w-[82%] bg-white h-full shadow-2xl flex flex-col">
-              <div class="px-4 py-3.5 border-b border-slate-200 flex items-center justify-between">
-                <span class="font-bold text-[#162a68] text-sm">Menu serwisu</span>
+              <div class="px-4 py-3.5 border-b border-red-100 flex items-center justify-between">
+                <span class="font-bold text-[#c80208] text-sm">Menu serwisu</span>
                 <button id="portal-menu-close" type="button" class="p-1 text-slate-500 hover:text-slate-800 text-lg leading-none">&times;</button>
               </div>
               <div id="portal-menu-items" class="p-3 flex-1 overflow-y-auto space-y-1 text-sm text-slate-800"></div>
@@ -247,7 +247,7 @@
 
           <!-- Bottom Navigation Bar -->
           <nav class="shrink-0 bg-white portal-nav-shadow border-t border-slate-200/80 px-1 pt-1.5 pb-2 grid grid-cols-5 items-end relative z-20 select-none">
-            <button type="button" data-nav="for-you" class="portal-nav-item flex flex-col items-center justify-center gap-0.5 text-[11px] text-slate-600 hover:text-[#142a66] transition">
+            <button type="button" data-nav="for-you" class="portal-nav-item flex flex-col items-center justify-center gap-0.5 text-[11px] text-slate-600 hover:text-[#c80208] transition">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                 <circle cx="12" cy="12" r="9"></circle>
                 <polyline points="12 7 12 12 15 14"></polyline>
@@ -255,7 +255,7 @@
               <span>Dla Ciebie</span>
             </button>
 
-            <button type="button" data-nav="reels" class="portal-nav-item flex flex-col items-center justify-center gap-0.5 text-[11px] text-slate-600 hover:text-[#142a66] transition">
+            <button type="button" data-nav="reels" class="portal-nav-item flex flex-col items-center justify-center gap-0.5 text-[11px] text-slate-600 hover:text-[#c80208] transition">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                 <circle cx="12" cy="12" r="9"></circle>
                 <polygon points="10 8.5 16 12 10 15.5 10 8.5" fill="currentColor" stroke="none"></polygon>
@@ -272,7 +272,7 @@
               </button>
             </div>
 
-            <button type="button" data-nav="weather" class="portal-nav-item flex flex-col items-center justify-center gap-0.5 text-[11px] text-slate-600 hover:text-[#142a66] transition">
+            <button type="button" data-nav="weather" class="portal-nav-item flex flex-col items-center justify-center gap-0.5 text-[11px] text-slate-600 hover:text-[#c80208] transition">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#eab308" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <circle cx="12" cy="12" r="4" fill="#fde047"></circle>
                 <path d="M12 2v2"></path><path d="M12 20v2"></path>
@@ -283,9 +283,9 @@
               <span id="portal-nav-city" class="truncate max-w-[68px]">Racibórz</span>
             </button>
 
-            <button type="button" data-nav="digest" class="portal-nav-item flex flex-col items-center justify-center gap-0.5 text-[11px] text-slate-600 hover:text-[#142a66] transition">
+            <button type="button" data-nav="digest" class="portal-nav-item flex flex-col items-center justify-center gap-0.5 text-[11px] text-slate-600 hover:text-[#c80208] transition">
               <div class="relative">
-                <span class="flex h-6 w-6 items-center justify-center rounded-full bg-[#1b3a8a] text-white">
+                <span class="flex h-6 w-6 items-center justify-center rounded-full bg-[#18181b] text-white">
                   <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
                     <line x1="8" y1="7" x2="19" y2="7"></line>
                     <line x1="8" y1="12" x2="19" y2="12"></line>
@@ -295,7 +295,7 @@
                     <circle cx="4.5" cy="17" r="1" fill="currentColor"></circle>
                   </svg>
                 </span>
-                <span id="portal-digest-badge" class="absolute -top-1 -right-1.5 min-w-[16px] h-4 px-1 rounded-full bg-[#e11d48] text-white text-[10px] font-bold flex items-center justify-center leading-none">24</span>
+                <span id="portal-digest-badge" class="absolute -top-1 -right-1.5 min-w-[16px] h-4 px-1 rounded-full bg-[#d6141a] text-white text-[10px] font-bold flex items-center justify-center leading-none">24</span>
               </div>
               <span>Skrót dnia</span>
             </button>
@@ -633,7 +633,7 @@
 
   <script>
     (function () {
-      const STORAGE_KEY = 'polish_news_portal_studio_v14';
+      const STORAGE_KEY = 'raciborski_express_studio_v15';
 
       function svgDataUri(svg) {
         return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg.trim());
@@ -680,8 +680,8 @@
       });
 
       const DEFAULT_STATE = {
-        brandMain: 'portal',
-        brandSub: 'teraz',
+        brandMain: 'Raciborski',
+        brandSub: 'Express',
         tickerAutoCycle: true,
         tickerTime: '11:24',
         tickerText: 'Bożonarodzeniowy rozejm w Ukrainie rozpoczęty. Zełenski podziękował Trumpowi',
@@ -1192,7 +1192,7 @@
         document.querySelectorAll('.portal-nav-item').forEach(btn => {
           const target = btn.getAttribute('data-nav');
           const active = (target === currentView);
-          btn.classList.toggle('text-[#142a66]', active);
+          btn.classList.toggle('text-[#c80208]', active);
           btn.classList.toggle('font-semibold', active);
           btn.classList.toggle('text-slate-600', !active);
         });
@@ -1201,7 +1201,7 @@
         const menuItemsEl = document.getElementById('portal-menu-items');
         const categories = ['Wydarzenia dnia', ...state.subtabs, 'Skrót dnia', 'Pogoda — ' + state.city];
         menuItemsEl.innerHTML = categories.map((label, idx) => `
-          <button type="button" data-menu-idx="${idx}" class="w-full text-left px-3 py-2 rounded-lg hover:bg-slate-100 font-medium text-slate-700 transition">
+          <button type="button" data-menu-idx="${idx}" class="w-full text-left px-3 py-2 rounded-lg hover:bg-red-50 hover:text-[#c80208] font-medium text-slate-700 transition">
             ${escapeHtml(label)}
           </button>
         `).join('');
@@ -1238,11 +1238,11 @@
           const related = state.articles.filter(a => a.id !== art.id).slice(0, 3);
           vp.innerHTML = `
             <div class="sticky top-0 z-10 bg-white/95 backdrop-blur border-b border-slate-200 px-3 py-2.5 flex items-center justify-between">
-              <button id="article-back-btn" type="button" class="flex items-center gap-1.5 text-xs font-semibold text-[#162a68] hover:opacity-75">
+              <button id="article-back-btn" type="button" class="flex items-center gap-1.5 text-xs font-semibold text-[#c80208] hover:opacity-75">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
                 Wróć do wiadomości
               </button>
-              <span class="text-[11px] font-bold uppercase tracking-wider text-blue-800">${escapeHtml(art.category || 'Wydarzenia')}</span>
+              <span class="text-[11px] font-bold uppercase tracking-wider text-[#c80208]">${escapeHtml(art.category || 'Wydarzenia')}</span>
             </div>
 
             <article class="pb-8">
@@ -1274,7 +1274,7 @@
                     ${related.map(r => `
                       <button type="button" data-open-article="${escapeHtml(r.id)}" class="w-full text-left flex gap-3 items-start group">
                         <img src="${safeImageSrc(r.image)}" alt="" class="w-24 h-14 rounded object-cover shrink-0 bg-slate-100" />
-                        <span class="text-[13px] font-bold leading-snug text-slate-800 group-hover:text-[#162a68] line-clamp-3">${escapeHtml(r.title)}</span>
+                        <span class="text-[13px] font-bold leading-snug text-slate-800 group-hover:text-[#c80208] line-clamp-3">${escapeHtml(r.title)}</span>
                       </button>
                     `).join('')}
                   </div>
@@ -1299,8 +1299,8 @@
               <h2 class="text-center text-[18px] tracking-wide font-normal text-slate-800 uppercase mb-3">${title}</h2>
               <div class="divide-y divide-slate-200">
                 ${state.articles.map(a => `
-                  <button type="button" data-open-article="${escapeHtml(a.id)}" class="w-full text-left py-3 flex gap-3 items-start hover:bg-slate-50 transition">
-                    <div class="shrink-0 text-[12px] font-bold text-[#0d47a1] pt-0.5 w-11">${escapeHtml(a.time || '16:00')}</div>
+                  <button type="button" data-open-article="${escapeHtml(a.id)}" class="w-full text-left py-3 flex gap-3 items-start hover:bg-red-50/40 transition">
+                    <div class="shrink-0 text-[12px] font-bold text-[#c80208] pt-0.5 w-11">${escapeHtml(a.time || '16:00')}</div>
                     <div class="min-w-0 flex-1">
                       <div class="text-[11px] uppercase font-semibold text-slate-400 mb-0.5">${escapeHtml(a.category || 'Wiadomości')}</div>
                       <div class="text-[14px] font-bold leading-snug text-slate-900">${escapeHtml(a.title)}</div>
@@ -1317,7 +1317,7 @@
         if (currentView === 'weather') {
           vp.innerHTML = `
             <div class="p-4 space-y-4">
-              <div class="rounded-2xl bg-gradient-to-br from-[#162a68] to-[#2563eb] text-white p-5">
+              <div class="rounded-2xl bg-gradient-to-br from-[#99070c] to-[#d6141a] text-white p-5">
                 <div class="text-xs uppercase tracking-wider opacity-80">Prognoza pogody</div>
                 <div class="text-2xl font-bold mt-1">${escapeHtml(state.city || 'Racibórz')}</div>
                 <div class="text-3xl font-extrabold mt-3">${escapeHtml(state.temp || '1°C · Pochmurno')}</div>
@@ -1327,7 +1327,7 @@
                   <div><div class="opacity-75">Noc</div><div class="font-bold mt-0.5">-3°C</div></div>
                 </div>
               </div>
-              <button type="button" id="weather-back-home" class="w-full rounded-xl border border-slate-200 py-2.5 text-xs font-semibold text-[#162a68] hover:bg-slate-50">
+              <button type="button" id="weather-back-home" class="w-full rounded-xl border border-slate-200 py-2.5 text-xs font-semibold text-[#c80208] hover:bg-red-50/40">
                 Wróć do wydarzeń dnia
               </button>
             </div>
@@ -1376,7 +1376,7 @@
 
           vp.innerHTML = `
             <div class="sticky top-0 z-10 bg-white/95 backdrop-blur border-b border-slate-200 px-3 py-2.5 flex items-center justify-between">
-              <button id="recipe-back-btn" type="button" class="flex items-center gap-1.5 text-xs font-semibold text-[#162a68] hover:opacity-75">
+              <button id="recipe-back-btn" type="button" class="flex items-center gap-1.5 text-xs font-semibold text-[#c80208] hover:opacity-75">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
                 Wróć do portalu
               </button>
@@ -1408,7 +1408,7 @@
                   <div class="text-xs font-extrabold uppercase tracking-wider text-slate-500">Przygotowanie</div>
                   ${stepParas.map((p, idx) => `
                     <div class="flex gap-2.5">
-                      <span class="shrink-0 h-5 w-5 rounded-full bg-[#162a68] text-white text-[11px] font-bold flex items-center justify-center mt-0.5">${idx + 1}</span>
+                      <span class="shrink-0 h-5 w-5 rounded-full bg-[#c80208] text-white text-[11px] font-bold flex items-center justify-center mt-0.5">${idx + 1}</span>
                       <p class="flex-1">${escapeHtml(p)}</p>
                     </div>
                   `).join('')}
@@ -1422,7 +1422,7 @@
                         <button type="button" data-open-recipe="${escapeHtml(r.id)}" class="w-full text-left flex gap-3 items-start group">
                           <img src="${safeImageSrc(r.image)}" alt="" class="w-20 h-14 rounded object-cover shrink-0 bg-slate-100" />
                           <div class="min-w-0 flex-1">
-                            <div class="text-[13px] font-bold leading-snug text-slate-800 group-hover:text-[#162a68] line-clamp-2">${escapeHtml(r.title)}</div>
+                            <div class="text-[13px] font-bold leading-snug text-slate-800 group-hover:text-[#c80208] line-clamp-2">${escapeHtml(r.title)}</div>
                             <div class="text-[11px] text-amber-800 font-medium mt-0.5">${escapeHtml(r.badge || '')}</div>
                           </div>
                         </button>
@@ -1449,9 +1449,9 @@
         const recipes = state.recipes || [];
         const marqueeItemsHtml = state.articles.map(a => `
           <button type="button" data-open-article="${escapeHtml(a.id)}" class="inline-flex items-center gap-1.5 mr-7 text-left hover:underline bg-transparent border-0 p-0 cursor-pointer">
-            <span class="text-[12px] font-bold text-[#1d4ed8] tabular-nums">${escapeHtml(a.time || '16:30')}</span>
-            <span class="text-[12.5px] font-semibold text-[#1e293b]">${escapeHtml(a.title)}</span>
-            <span class="ml-5 text-[#93c5fd] font-black">&bull;</span>
+            <span class="text-[12px] font-bold text-[#c80208] tabular-nums">${escapeHtml(a.time || '16:30')}</span>
+            <span class="text-[12.5px] font-semibold text-[#18181b]">${escapeHtml(a.title)}</span>
+            <span class="ml-5 text-[#f0a3a6] font-black">&bull;</span>
           </button>
         `).join('');
         const totalTickerChars = state.articles.reduce((sum, a) => sum + (a.title || '').length + 14, 0);
@@ -1460,8 +1460,8 @@
         vp.innerHTML = `
           <!-- Live CNN / TVN24-Style Right-to-Left Scrolling Breaking Ticker Bar -->
           <div class="portal-ticker-bar w-full flex items-center overflow-hidden">
-            <div class="shrink-0 z-10 bg-[#0d47a1] text-white px-2.5 py-2 text-[11px] font-black uppercase tracking-wide flex items-center gap-1 shadow-sm">
-              <span class="h-1.5 w-1.5 rounded-full bg-red-400 animate-pulse"></span>
+            <div class="shrink-0 z-10 bg-[#c80208] text-white px-2.5 py-2 text-[11px] font-black uppercase tracking-wide flex items-center gap-1 shadow-sm">
+              <span class="h-1.5 w-1.5 rounded-full bg-white animate-pulse"></span>
               NOWE
             </div>
             ${state.tickerAutoCycle && state.articles.length ? `
@@ -1472,24 +1472,24 @@
                 </div>
               </div>
             ` : `
-              <button type="button" ${hero ? `data-open-article="${escapeHtml(hero.id)}"` : ''} class="flex-1 min-w-0 px-2.5 py-2 flex items-center gap-1.5 text-left hover:bg-blue-50/70 transition overflow-hidden">
-                <span class="shrink-0 text-[12px] font-bold text-[#1d4ed8] tabular-nums">${escapeHtml(state.tickerTime || '16:28')}</span>
-                <span class="flex-1 min-w-0 text-[12.5px] font-medium text-[#1e293b] truncate">${escapeHtml(state.tickerText || '')}</span>
+              <button type="button" ${hero ? `data-open-article="${escapeHtml(hero.id)}"` : ''} class="flex-1 min-w-0 px-2.5 py-2 flex items-center gap-1.5 text-left hover:bg-red-50/70 transition overflow-hidden">
+                <span class="shrink-0 text-[12px] font-bold text-[#c80208] tabular-nums">${escapeHtml(state.tickerTime || '16:28')}</span>
+                <span class="flex-1 min-w-0 text-[12.5px] font-medium text-[#18181b] truncate">${escapeHtml(state.tickerText || '')}</span>
               </button>
             `}
           </div>
 
           <!-- Section Header + Subtabs -->
-          <div class="pt-3.5 pb-2.5 bg-gradient-to-b from-[#f4f9fe] to-white">
-            <h2 class="text-center text-[20px] font-normal tracking-[0.04em] text-[#1e293b] uppercase px-4">
+          <div class="pt-3.5 pb-2.5 bg-gradient-to-b from-[#fef5f5] to-white">
+            <h2 class="text-center text-[20px] font-normal tracking-[0.04em] text-[#18181b] uppercase px-4">
               ${escapeHtml(state.sectionTitle || 'WYDARZENIA DNIA')}
             </h2>
             <div class="mt-2.5 px-3 flex items-center justify-center gap-4 overflow-x-auto no-scrollbar whitespace-nowrap">
               ${state.subtabs.map((tab, i) => `
                 <button type="button" data-subtab="${i}" class="text-[11px] font-semibold tracking-wide uppercase pb-0.5 border-b-2 transition ${
                   i === activeSubtabIndex
-                    ? 'text-[#162a68] border-[#162a68]'
-                    : 'text-[#334155] border-transparent hover:text-[#162a68]'
+                    ? 'text-[#c80208] border-[#c80208]'
+                    : 'text-[#334155] border-transparent hover:text-[#c80208]'
                 }">
                   ${escapeHtml(tab)}
                 </button>
@@ -1514,12 +1514,12 @@
           <!-- Secondary Feed Articles -->
           <div class="divide-y divide-slate-200/80 bg-white">
             ${feed.map(art => `
-              <button type="button" data-open-article="${escapeHtml(art.id)}" class="w-full px-3.5 py-3.5 flex items-start gap-3 text-left hover:bg-slate-50/90 active:bg-slate-100 transition">
+              <button type="button" data-open-article="${escapeHtml(art.id)}" class="w-full px-3.5 py-3.5 flex items-start gap-3 text-left hover:bg-red-50/30 active:bg-red-50/60 transition">
                 <div class="w-[116px] h-[72px] shrink-0 overflow-hidden bg-slate-100 rounded-[2px]">
                   <img src="${safeImageSrc(art.image)}" alt="" class="w-full h-full object-cover block" />
                 </div>
                 <div class="min-w-0 flex-1 pt-0.5">
-                  <h4 class="text-[14.5px] font-semibold leading-[1.3] text-[#182230] line-clamp-3">
+                  <h4 class="text-[14.5px] font-semibold leading-[1.3] text-[#18181b] line-clamp-3">
                     ${escapeHtml(art.title)}
                   </h4>
                 </div>
@@ -1533,7 +1533,7 @@
               <div class="flex items-center justify-between mb-3">
                 <div>
                   <div class="text-[10px] font-extrabold uppercase tracking-wider text-amber-700">SMACZNEGO &middot; ŚWIĄTECZNY STÓŁ</div>
-                  <h3 class="text-[17px] font-extrabold text-[#162a68] tracking-tight leading-tight">KUCHNIA: ŚLIWKI I CZOSNEK</h3>
+                  <h3 class="text-[17px] font-extrabold text-[#c80208] tracking-tight leading-tight">KUCHNIA: ŚLIWKI I CZOSNEK</h3>
                 </div>
                 <span class="rounded-full bg-amber-100 px-2.5 py-0.5 text-[10px] font-bold text-amber-900">HITY ZIMY</span>
               </div>
@@ -1546,7 +1546,7 @@
                       <span class="absolute top-1.5 right-1.5 rounded bg-slate-900/75 px-1.5 py-0.5 text-[10px] font-bold text-white">${escapeHtml(rec.time || '45 min')}</span>
                     </div>
                     <div class="p-2.5 flex-1 flex flex-col justify-between gap-1.5">
-                      <h4 class="text-[12.5px] font-bold leading-snug text-[#182230] line-clamp-3 group-hover:text-[#162a68]">
+                      <h4 class="text-[12.5px] font-bold leading-snug text-[#18181b] line-clamp-3 group-hover:text-[#c80208]">
                         ${escapeHtml(rec.title)}
                       </h4>
                       <div class="text-[10.5px] font-semibold text-amber-800 truncate">

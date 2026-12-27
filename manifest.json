@@ -1,13 +1,13 @@
 {
-  "name": "Interia",
-  "short_name": "Interia",
-  "description": "Najważniejsze wiadomości z kraju i ze świata",
+  "name": "Raciborski Express",
+  "short_name": "Raciborski Express",
+  "description": "Najważniejsze wiadomości z Raciborza, regionu i ze świata",
   "start_url": "./index.html?app=1",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#ffffff",
-  "theme_color": "#162a68",
+  "theme_color": "#c80208",
   "icons": [
     {
       "src": "icon-192.png",
